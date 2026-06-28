@@ -1,0 +1,28 @@
+# Build outputs
+*.o
+*.out
+*.exe
+*.dSYM/
+memgrind
+memtest
+test
+freeTest1
+freeTest2
+freeTest3
+spell
+mysh
+nimd
+test_nimd
+
+# Archives and generated files
+*.tar
+*.zip
+__pycache__/
+*.pyc
+
+# Course or personal metadata
+AUTHOR
+
+# Editor/system files
+.DS_Store
+.vscode/
